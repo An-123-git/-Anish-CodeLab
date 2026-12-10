@@ -1,1 +1,8 @@
-
+[theme]
+base = "dark"
+primaryColor = "#41D9FF"
+backgroundColor = "#060B14"
+secondaryBackgroundColor = "#101E30"
+textColor = "#EAF4FF"
+[client]
+showErrorDetails = "none"
