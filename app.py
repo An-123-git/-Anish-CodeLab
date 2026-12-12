@@ -28,6 +28,7 @@ def image(name, mime):
 logo = image("logo.jpeg", "image/jpeg")
 hero = image("agentic-ai.png", "image/png")
 portrait = image("anish.webp", "image/webp")
+certificate = image("certificate.png", "image/png")
 
 # ==============================
 # WHATSAPP BUSINESS
@@ -525,9 +526,29 @@ st.html(f"""
 
         <div class="about">
 
-            <img class="photo"
-                 src="{portrait}"
-                 alt="Anish - Creator of Anish CodeLab">
+            <div style="width:100%; min-width:0;">
+
+    <img class="photo"
+         src="{portrait}"
+         alt="Anish - Creator of Anish CodeLab">
+
+    <div style="margin-top:20px;">
+
+        <div class="eyebrow"
+             style="text-align:center; margin-bottom:12px;">
+            Microsoft Certified
+        </div>
+
+        <img class="photo"
+             src="{certificate}"
+             alt="Microsoft Certification"
+             style="width:100%; height:auto;
+                    object-fit:contain;
+                    border-radius:8px;">
+
+    </div>
+
+</div>
 
             <div>
 
