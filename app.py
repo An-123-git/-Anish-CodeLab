@@ -656,10 +656,3 @@ st.html(f"""
 
 </main>
 
-<a class="ai-concierge"
-   href="{AGENT_URL}"
-   target="_blank"
-   rel="noopener noreferrer">
-   ✨ Anish AI Concierge
-</a>
-""")
