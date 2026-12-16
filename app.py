@@ -34,7 +34,6 @@ certificate = image("certificate.png", "image/png")
 # ==============================
 
 WHATSAPP_NUMBER = "919390812042"
-AGENT_URL = "https://agents-123.app.n8n.cloud/webhook/4e7f6d08-9aea-4b6d-88a6-1074ec9b133d/chat"
 
 contact = f"https://wa.me/{WHATSAPP_NUMBER}"
 
@@ -656,42 +655,6 @@ st.html(f"""
     </div>
 
 </main>
-
-""")
-
-
-st.html(f"""
-<style>
-.ai-concierge {{
-    position: fixed;
-    bottom: 25px;
-    right: 25px;
-    z-index: 99999;
-    background: linear-gradient(135deg, #007bff, #41d9ff);
-    color: #ffffff !important;
-    padding: 14px 22px;
-    border-radius: 50px;
-    font-size: 15px;
-    font-weight: 700;
-    text-decoration: none !important;
-    box-shadow: 0 0 25px #008cff66;
-    transition: all 0.3s ease;
-}}
-
-.ai-concierge:hover {{
-    transform: translateY(-4px);
-    box-shadow: 0 0 35px #41d9ff99;
-}}
-
-@media(max-width: 760px) {{
-    .ai-concierge {{
-        bottom: 15px;
-        right: 15px;
-        padding: 12px 18px;
-        font-size: 13px;
-    }}
-}}
-</style>
 
 <a class="ai-concierge"
    href="{AGENT_URL}"
