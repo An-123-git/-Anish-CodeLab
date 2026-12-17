@@ -28,6 +28,7 @@ def image(name, mime):
 logo = image("logo.jpeg", "image/jpeg")
 hero = image("agentic-ai.png", "image/png")
 portrait = image("anish.webp", "image/webp")
+certificate = image("certificate.png", "image/png")
 
 # ==============================
 # WHATSAPP BUSINESS
